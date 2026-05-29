@@ -13,7 +13,7 @@ A new flutter plugin project.
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Cuboid Inc.' => 'info@cuboidinc.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'open_mail/Sources/open_mail/**/*'
   s.dependency 'Flutter'
   s.platform = :ios, '8.0'
 
